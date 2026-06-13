@@ -1,0 +1,36 @@
+2nd Split
+
+2000    100
+2001    200
+2002    300      2007    800
+                  2008    900
+
+2003    400
+2006    700
+2004    500
+2005    600
+2009    1000
+
+
+cv = 5, Cross Validation across 5 different training and testing samples.
+
+model = RandomForestClassifier()
+
+cross_val_score(model, X, y, cv=5, score="accuracy")
+
+[.98, .99, .89, .88, .94]
+
+Stratified K Fold: Ex: Load iris
+
+Setosa Virginica Versicolor
+
+150: 50 setosa 50 virginica 50 versicolor
+
+80:20 for the 150 is 120 rows to be trained.
+
+Train: 50 Setosa 50 virginica 20 Versicolor
+
+Example 2:
+100: 80 , Male - 20, Female
+
+80:20 , 60 Male, 20 Female

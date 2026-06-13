@@ -1,0 +1,35 @@
+1. Supervised Learning
+   - Classification
+   - Regression
+
+2. Ensemble Learning
+   Combining multiple machine learning models to improve performance.
+
+   A. Bagging (Parallel)
+      - Models are trained independently and in parallel.
+      - Example:
+          * RandomForestClassifier
+          * RandomForestRegressor
+
+   B. Boosting (Sequential/Series)
+      - Models are trained one after another.
+      - Each new model tries to correct the errors of the previous model.
+      - Examples:
+          * AdaBoost
+          * Gradient Boosting
+          * XGBoost
+          * LightGBM
+
+RandomForestClassifier / RandomForestRegressor:
+
+n_estimator = 5
+
+Form 5 trees: (If dataset contains 100 rows)
+
+Tree1 ---> DS ---> Original 30 ---> 100
+Tree2 ---> DS ---> Original 20 ---> 100
+Tree3 ---> DS
+Tree4 ---> DS
+Tree5 ---> DS
+
+Bootstrap Sampling:
