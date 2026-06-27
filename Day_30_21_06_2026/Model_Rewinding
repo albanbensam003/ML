@@ -1,0 +1,24 @@
+1. Model
+  1.1 Supervised - With known labels or targets
+     a. Regression: Continuous Value
+        a.1 Linear Regression
+             input: Linear relationship, Smaller Dataset, Smaller Dimension
+             output: Continuous Values
+
+        b.1  Decision Tree Regression
+             input: Non-Linear Relationship, Medium Dataset, Smaller Dimension
+             output: continuous Values
+
+     b. Classification: Categorical Value
+        b.1 Binary Classification
+           b.1.1 Logistic Regression
+               input: Linear relationship, Smaller Dataset, Smaller Dimension
+               output: Binary Classification
+
+         b.2 Multi Classification
+           b.2.1 Decision Tree Regression
+             input: Non-Linear Relationship, Medium Dataset, Smaller Dimension
+             output: Categorical Values
+
+
+  1.2 UnSupervised - without known labels or not worrying about labels

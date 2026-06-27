@@ -1,0 +1,36 @@
+| Situation                     | Best Metric           | Reason                          |
+| ----------------------------- | --------------------- | ------------------------------- |
+| Balanced Classes              | Accuracy              | Classes are equally represented |
+| Imbalanced Classes            | Precision, Recall, F1 | Accuracy becomes misleading     |
+| Fraud Detection               | Recall                | Missing fraud is costly         |
+| Spam Detection                | Precision             | False alarms are costly         |
+| Medical Diagnosis             | Recall                | Missing disease is dangerous    |
+| General Classification        | F1 Score              | Balance of Precision and Recall |
+| Probability Output Evaluation | ROC-AUC               | Measures ranking quality        |
+| Severe Imbalance              | PR-AUC                | Better than ROC-AUC             |
+
+Regression:
+
+| Situation            | Metric   | Interpretation         |
+| -------------------- | -------- | ---------------------- |
+| General Regression   | MAE      | Average absolute error |
+| Large Errors Matter  | RMSE     | Penalizes big mistakes |
+| Business Forecasting | MAPE     | Percentage error       |
+| Model Comparison     | R² Score | Variance explained     |
+| Robust to Outliers   | MAE      | Less affected          |
+
+
+Use Case:
+
+| Situation                     | Example Dataset                | Why This Situation Exists                                        | Metric                |
+| ----------------------------- | ------------------------------ | ---------------------------------------------------------------- | --------------------- |
+| Balanced Classes              | Employee Gender Prediction     | 5000 Male, 5000 Female                                           | Accuracy              |
+| Imbalanced Classes            | Customer Churn                 | 9500 Stay, 500 Leave                                             | Precision, Recall, F1 |
+| Fraud Detection               | Credit Card Transactions       | 999,000 Genuine, 1,000 Fraud                                     | Recall                |
+| Spam Detection                | Email Spam Filter              | Want to avoid marking good emails as spam                        | Precision             |
+| Medical Diagnosis             | Cancer Detection               | Missing a cancer patient is dangerous                            | Recall                |
+| General Classification        | Loan Default Prediction        | Need balance between catching defaults and avoiding false alarms | F1                    |
+| Probability Output Evaluation | Insurance Risk Score           | Model outputs risk probability instead of Yes/No                 | ROC-AUC               |
+| Severe Imbalance              | Manufacturing Defect Detection | 999,900 Good Products, 100 Defective                             | PR-AUC                |
+
+

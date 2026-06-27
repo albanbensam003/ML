@@ -1,0 +1,34 @@
+1. Image 2. Audio 3. Videos --- UnStructured - DL
+4. CSV   ---> Structured + UnStructured Learning - ML + DL
+5. sequential ---> Semi-Structured - LLM/NLP
+
+Machine Learning:
+1. sklearn - scikit-learn
+Deep Learning:
+Perceptron - Basic Neural Network (ANN)
+  1. Input 2. Output ---> 1. input 2. hidden 3. output (aNN)
+Convolutional NN - CNN - Advanced for image process
+  1, input 2. hidden  2.1 maxpooling and many detailing 3. output
+Recurrent NN - RNN
+  1. input 2. hidden (deeper) 3. output
+Transformers, LSTM (Long Short Term Memory)
+
+
+1. sklearn (structured)
+2. tensorflow (google - not widely used)
+3. torch (meta - widely used)
+4. nltk (NLP - natural language tool kit)
+5. transformers (HuggingFace - LLM - Text Generation, ...)
+6. diffusers(HuggingFace - LLM - Image Generation...)
+7. torchvision(meta - widely used for video)
+8. torchaudio(meta - widely used for audio)
+
+
+Data Type       ------>  Architecture:
+--------------------------------------------------------
+Structured Data ------>   ANN
+Images          ------>   CNN
+Text            ------>   RNN / LSTM / Transformer
+Time Series     ------>   RNN / LSTM / Transformer
+Audio           ------>   CNN / Transformer
+LLM             ------>   Transformer
