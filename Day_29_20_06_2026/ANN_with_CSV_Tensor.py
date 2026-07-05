@@ -5,6 +5,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from tensorflow import keras
 from tensorflow.keras import layers
+from sklearn.metrics import confusion_matrix
 
 # 1. Load CSV
 df = pd.read_csv("customer_churn.csv")
@@ -43,7 +44,7 @@ model.compile(
 # 5. Train with epochs and batch_size
 model.fit(
     X_train, y_train,
-    epochs=100,
+    epochs=10,
     batch_size=32,
     validation_split=0.2,
     verbose=1
@@ -54,3 +55,6 @@ y_pred_prob = model.predict(X_test)
 y_pred = (y_pred_prob > 0.5).astype(int)
 
 print("Accuracy:", np.mean(y_pred == y_test))
+
+cm = confusion_matrix(y_test, y_pred)
+print(cm)

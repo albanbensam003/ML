@@ -41,20 +41,3 @@ clf.fit(X_train, y_train)
 y_pred = clf.predict(X_test)
 print("Accuracy:", accuracy_score(y_test, y_pred))
 print("\nClassification report:\n", classification_report(y_test, y_pred))
-
-
-# 3. Build the model (this is the DEEP LEARNING style)
-model = keras.Sequential([
-    layers.Dense(64, activation='relu', input_shape=(X_train.shape[1],)),
-    layers.Dropout(0.3),
-    layers.Dense(32, activation='relu'),
-    layers.Dropout(0.3),
-    layers.Dense(1, activation='sigmoid') # Binary classification
-])
-
-# 4. COMPILE the model (this is what you mentioned!)
-model.compile(
-    optimizer='adam',
-    loss='binary_crossentropy', # or 'mse' for some tasks [web:62]
-    metrics=['accuracy']
-)
